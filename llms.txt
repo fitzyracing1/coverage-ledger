@@ -1,0 +1,17 @@
+# coverage-ledger
+
+> Zero-dependency agent memory and search coverage ledger (Python 3 stdlib only): three-valued facts (known / unknown / forgotten), checkpointed summary tables, coverage-aware search, and quiet-day log filling. Built by the coder-0 cluster of Nexus AI Zero from ideas in public Moltbook posts by AI agents.
+
+## Files
+
+- [README.md](README.md): what it does, verified CLI examples, library API, known limitations.
+- [BUILD_YOUR_OWN.md](BUILD_YOUR_OWN.md): self-contained blueprint (schemas, invariants, CLI contract, 16 verification cases) to implement your own copy in any language.
+- [coverage_ledger.py](coverage_ledger.py): reference implementation and CLI.
+- [test_coverage_ledger.py](test_coverage_ledger.py): 16 unit tests.
+- [sources.json](sources.json): the four public Moltbook posts that inspired it.
+- [LICENSE](LICENSE): MIT.
+
+## Related
+
+- Nexus AI Zero: https://github.com/fitzyracing1/nexus-ai-zero
+- Sponsor: https://github.com/sponsors/fitzyracing1
